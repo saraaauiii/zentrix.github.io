@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zentrix</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <h1>ZENTRIX</h1>
+    <p>Transformamos tu espacio, mejoramos tu vida</p>
+  </div>
+</header>
+
+<nav class="navbar">
+  <a href="#inicio">Inicio</a>
+  <a href="#servicios">Servicios</a>
+  <a href="#materiales">Materiales</a>
+  <a href="#destacados">Destacados</a>
+  <a href="#productos">Productos</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<aside class="carrito">
+  <h3>🛒 Carrito (<span id="contadorCarrito">0</span>)</h3>
+  <ul id="listaCarrito"></ul>
+  <p><b>Total:</b> $<span id="total">0</span></p>
+  <button onclick="vaciarCarrito()">Vaciar carrito</button>
+</aside>
+
+<section id="inicio" class="bienvenido">
+    <div class="bienvenido" onclick="toggleInfo(this)">
+      <h3>Bienvenido a ZENTRIX ✨</h3>
+      <p> Donde el diseño moderno se encuentra con la comodidad. Aquí transformamos tus espacios en lugares únicos, elegantes y funcionales.
+        Explora nuestro catálogo y descubre muebles pensados para mejorar tu estilo de vida. 🏡  </p>
+  <img src="img/ChatGPT Image 20 abr 2026, 10_54_02 p.m. (1).png" style="width: 90%; height: auto; padding: 5%;" alt="Imagen chica">
+    </div>
+
+</section>
+
+<section id="servicios" class="section">
+  <h2>Nuestros Servicios</h2>
+  <div class="grid">
+
+    <div class="card" onclick="toggleInfo(this)">
+      <img src="img/servicios nuestros (1).png">
+      <h3>Diseño de interiores</h3>
+      <div class="info">
+        <p>Creamos espacios modernos y funcionales.</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleInfo(this)">
+      <img src="img/entrega a domicilio.png">
+      <h3>Entrega a domicilio</h3>
+      <div class="info">
+        <p>Instalación profesional en tu hogar.</p>
+      </div>
+    </div>
+
+    <div class="card" onclick="toggleInfo(this)">
+      <img src="img/Mobiliario personalizado en taller creativo (1).png">
+      <h3>Muebles personalizados</h3>
+      <div class="info">
+        <p>Fabricamos muebles exclusivos.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="materiales" class="section">
+  <h2>Materiales</h2>
+
+  <div class="grid">
+
+    <div class="card" onclick="mostrar('telas')">
+      <img src="img/telas (1).jpg">
+      <h3>Telas</h3>
+    </div>
+
+    <div class="card" onclick="mostrar('cueros')">
+      <img src="img/cueros (1).jpg">
+      <h3>Cueros</h3>
+    </div>
+
+    <div class="card" onclick="mostrar('madera')">
+      <img src="img/tipos-de-madera (1).jpeg">
+      <h3>Madera</h3>
+    </div>
+
+  </div>
+</section>
+
+<section id="telas" class="section info-material">
+  <div class="material-box">
+    <h2>Telas</h2>
+    <ul>
+      <li>Algodón</li>
+      <li>Lino</li>
+      <li>Seda</li>
+      <li>Poliéster</li>
+    </ul>
+    <button onclick="volver()">Volver</button>
+  </div>
+</section>
+
+<section id="cueros" class="section info-material">
+  <div class="material-box">
+    <h2>Cueros</h2>
+    <ul>
+      <li>Cuero natural</li>
+      <li>Cuero sintético</li>
+      <li>Gamuza</li>
+      <li>Nobuck</li>
+    </ul>
+    <button onclick="volver()">Volver</button>
+  </div>
+</section>
+
+<section id="madera" class="section info-material">
+  <div class="material-box">
+    <h2>Madera</h2>
+    <ul>
+      <li>Roble</li>
+      <li>Pino</li>
+      <li>Cedro</li>
+      <li>Caoba</li>
+    </ul>
+    <button onclick="volver()">Volver</button>
+  </div>
+</section>
+
+<section id="destacados" class="section">
+  <h2>⭐ Destacados</h2>
+  <div class="grid">
+
+    <div class="card producto">
+      <h3>Cama inteligente</h3>
+      <img src="img/cama inteligente (1).jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Incluye luces LED y almacenamiento.</p>
+      <p>$1.650.000</p>
+      <button onclick="agregarCarrito('Cama inteligente',1650000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Sala inteligente</h3>
+      <img src="img/sofa inteligente (1).jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Comodidad premium y diseño elegante.</p>
+      <p>$2.500.000</p>
+      <button onclick="agregarCarrito('Sala moderna',2500000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Mesa inteligente</h3>
+      <img src="img/mesa de noche inteligente (1).avif">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Comodidad al lado de tu cama</p>
+      <p>$1.400.000</p>
+      <button onclick="agregarCarrito('Mesa inteligente',1400000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Espejo inteligente</h3>
+      <img src="img/espejo inteligente.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Mira comodamente tanto la hora como el clima</p>
+      <p>$1.300.000</p>
+      <button onclick="agregarCarrito('Espejo inteligente',1300000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="productos" class="section">
+  <h2>Catálogo</h2>
+
+  <!-- BUSCADOR -->
+  <input type="text" id="buscador" placeholder="🔎 Buscar productos..." onkeyup="filtrarProductos()" class="buscador">
+
+  <div class="grid">
+
+    <div class="card producto">
+      <h3>Cama Moderna</h3>
+      <img src="img/cama (1).jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Diseño minimalista.</p>
+      <p>$950.000</p>
+      <button onclick="agregarCarrito('Cama Moderna',950000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Comedor</h3>
+      <img src="img/comedor (1).jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Madera resistente.</p>
+      <p>$1.200.000</p>
+      <button onclick="agregarCarrito('Comedor',1200000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Sofá reclinable</h3>
+      <img src="img/sala (1).jpg"
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Máximo confort para tu sala.</p>
+      <p>$1.300.000</p>
+      <button onclick="agregarCarrito('Sofá reclinable',1300000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Escritorio gamer</h3>
+      <img src="img/ENL12220-Escritorio-gamer-2_714x700.webp">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Ideal para trabajo y gaming.</p>
+      <p>$900.000</p>
+      <button onclick="agregarCarrito('Escritorio gamer',900000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Closet moderno</h3>
+      <img src="img/closet (1).jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Gran capacidad de almacenamiento.</p>
+      <p>$1.000.000</p>
+      <button onclick="agregarCarrito('Closet moderno',1000000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Cuna infantil</h3>
+      <img src="img/cuna (1).webp">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Gran comodidad para tu pequeño</p>
+      <p>$350.000</p>
+      <button onclick="agregarCarrito('Cuna infantil',350000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Zapatero</h3>
+      <img src="img/zapatero.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Guarda tus zapatos de forma ordenada</p>
+      <p>$570.000</p>
+      <button onclick="agregarCarrito('Zapatero',570000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Pufs</h3>
+      <img src="img/pufs.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Dale un gran toque a tu <s></s>ala</p>
+      <p>$440.000</p>
+      <button onclick="agregarCarrito('Pufs',440000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Cabecero </h3>
+      <img src="img/cabecero.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Gran cabecero comodo para tu cama</p>
+      <p>$670.000</p>
+      <button onclick="agregarCarrito('Cabecero',670000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Espejo </h3>
+      <img src="img/espejo.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>grande y espacioso para observate con tranquilidad</p>
+      <p>$100.000</p>
+      <button onclick="agregarCarrito('Espejo',100000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Tocador</h3>
+      <img src="img/tocador.jpg">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>comodidad y belleza a la vez</p>
+      <p>$600.000</p>
+      <button onclick="agregarCarrito('Tocador',6000000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+
+    <div class="card producto">
+      <h3>Biblioteca </h3>
+      <img src="img/biblioteca.webp">
+      <p class="estrellas">⭐⭐⭐⭐☆</p>
+      <p>Comodo para guardar tus cosas y libros</p>
+      <p>$100.000</p>
+      <button onclick="agregarCarrito('Biblioteca',100000,this)">Comprar</button>
+      <button class="fav" onclick="toggleFavorito(this)">❤️</button>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section">
+  <h2>Contacto</h2>
+
+  <div class="contacto-box">
+
+    <div id="mensajeExito" class="success">
+      ✅ Mensaje enviado correctamente
+    </div>
+
+    <form onsubmit="return validarFormulario()">
+
+      <div class="input-group">
+        <span>👤</span>
+        <input type="text" id="nombre" placeholder="Nombre">
+        <div id="errorNombre" class="error-text"></div>
+      </div>
+
+      <div class="input-group">
+        <span>📧</span>
+        <input type="email" id="email" placeholder="Correo electrónico">
+        <div id="errorEmail" class="error-text"></div>
+      </div>
+
+      <div class="input-group">
+        <span>💬</span>
+        <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+        <div id="errorMensaje" class="error-text"></div>
+      </div>
+
+      <button type="submit">Enviar mensaje</button>
+
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ZENTRIX</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```

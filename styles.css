@@ -1,0 +1,353 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #f8f8f8, #eaeaea);
+  color: #333;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #2c2c2c, #3a3a3a);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #2e2e2e;
+  padding: 15px;
+  text-align: center;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+/* SECCIONES */
+.section {
+  padding: 60px 10px;
+  text-align: center;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* TARJETAS */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  width: 250px;
+  border: 1px solid #ddd;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.bienvenido {
+  text-align: center;
+  font-size: 25px;
+  max-width: 1000px; /* más ancho */
+  width: 400%;
+  margin: 40px auto;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+/* IMÁGENES */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+
+
+/* BOTONES */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  background: #555;
+}
+
+.carrito {
+  position: fixed;
+  right: 20px;
+  top: 120px;
+  background: #ffffff;
+  padding: 20px;
+  width: 260px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.carrito li {
+  background: #f7f7f7;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* FOOTER */
+footer {
+  background: #2e2e2e;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* CONTENEDOR DE MATERIALES */
+.material-box {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #ddd;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+/* LISTA DENTRO DE LA CAJA */
+.material-box ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* CADA MATERIAL */
+.material-box li {
+  background: #f7f7f7;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  transition: 0.3s;
+}
+
+/* EFECTO HOVER */
+.material-box li:hover {
+  background: #eaeaea;
+  transform: translateY(-3px);
+}
+
+/* BOTÓN VOLVER */
+.material-box button {
+  margin-top: 20px;
+}
+
+/* CAJA PRINCIPAL */
+.contacto-box {
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 18px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+.contacto-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* GRUPO INPUT */
+.input-group {
+  position: relative;
+}
+
+/* ICONOS */
+.input-group span {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #888;
+}
+
+/* INPUTS */
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px 12px 12px 35px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* TEXTAREA */
+.input-group textarea {
+  resize: none;
+}
+
+/* FOCUS */
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #444;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* ERROR */
+.error {
+  border-color: red !important;
+}
+
+/* MENSAJE DE ERROR */
+.error-text {
+  color: red;
+  font-size: 12px;
+  margin-top: 3px;
+}
+
+/* BOTÓN */
+.contacto-box button {
+  padding: 12px;
+  border-radius: 10px;
+  background: #2e2e2e;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contacto-box button:hover {
+  background: #444;
+}
+
+/* MENSAJE ÉXITO */
+.success {
+  background: #e6ffe6;
+  border: 1px solid #00aa00;
+  padding: 12px;
+  border-radius: 10px;
+  color: #006600;
+  text-align: center;
+  display: none;
+}
+
+.info-material {
+  display: none;
+}
+
+/* ===================== NUEVAS MEJORAS ===================== */
+
+/* BUSCADOR */
+.buscador {
+  width: 320px;
+  padding: 12px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.buscador:focus {
+  border-color: #666;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+/* FAVORITOS ❤️ */
+.fav {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+.fav:hover {
+  transform: scale(1.2);
+}
+
+.fav.activo {
+  color: red;
+}
+
+/* ESTRELLAS ⭐ */
+.estrellas {
+  color: gold;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+/* ANIMACIÓN BOTÓN AGREGADO */
+.agregado {
+  background: green !important;
+  transform: scale(1.05);
+}
+
+/* MEJORAS EN TARJETAS PRODUCTO */
+.producto {
+  position: relative;
+}
+
+/* BOTONES DENTRO DE CARD */
+.producto button {
+  margin-top: 8px;
+}
+
+/* RESPONSIVE (CELULAR) */
+@media (max-width: 768px) {
+
+  .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .carrito {
+    position: static;
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .buscador {
+    width: 90%;
+  }
+}
+
